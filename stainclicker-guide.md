@@ -1,13 +1,21 @@
 this is a poorly made guide to hit game STAIN CLICKER!!!!!
 
 CHAPTERS:
+
  1: core mechanics
+
 -1.1:UI structure
+
 -1.2:buildings
+
 -1.3:XP and LEVELS
+
 2: ascension
+
 -2.1:asc basics
+
 -2.2:crystal stains
+
 3: PLACEHOLDER
 
 ***
