@@ -53,4 +53,4 @@ upon reaching level 100 you will unlock the ability to ascend, costing lots of s
 
 -----2.2:
 
-the stain crystalization device is unlocked after your first ascension, it can be activated by paying an amount of stains equal to 100 times your SPC + 100,000. once active it will take one hour to produce a crystal, however it will malfunction if the game is reloaded, causing you to lose the crystal. once successfully formed, the crystal will be automatily collected and will persist through ascension. crystals are a valuebal currency usable for many things including (CURRENTLY NOTHING).
+the stain crystalization device is unlocked after your first ascension, it can be activated by paying an amount of stains equal to 100 times your SPC + 100,000. once active you must click goor a total of [500 - ascension] to complete the crystal, however the device will malfunction if the game is reloaded, causing you to lose the crystal. once successfully formed, the crystal will be automatily collected and will persist through ascension. crystals are a valuebal currency usable for many things including (CURRENTLY NOTHING).
