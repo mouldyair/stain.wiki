@@ -72,11 +72,51 @@ as you reach higher levels of ascension you will unlock minigames that provide b
 
 ---------------2.3.1.1 RPG basics:
 the RPG menu consists of 9 main parts:
-*    
-*    
-*    
+
+*    the floor number is used to indicate what dungeon floor your on. the floor determines what enemies can appear. the floor count increases by 1 when you kill an enemy and resets when you die 
+*    the enemy name is displayed between the floor name and enemy hp. it indicates what enemy you are fighting, with each enemy having different stats and appearing at different floors.
+*    enemy Hp can be differentiated from player hp by the way it is written, with enemy hp written as "XHP". it represents the remaining health of an enemy (some enemies can heal). 
+*    player HP represents the players health. it is written as "HP: X/Y" where X is the players current HP and Y is their max HP. your HP will decrease when enemies attack you.
+*    your mana is what allows you to cast spells, mana will regenerate each turn, but can be regenerated faster by casting the FOCUS spell. your max mana and mana regen can be increased by upgrading your magic stat 
+*    the attack button is a button that uses your turn to damage your enemy
+*    the spells section contains 3 spells be default: HEAL, FIRE and FOCUS.
+HEAL uses mana to regenerate your HP. FIRE uses mana to deal damage. FOCUS regenerates mana
+*    the upgrade buttons let you spend crystals to permanently increase one of your stats 
+*    your stats are shown at the bottom of the RPG section. HP (default 10) increases your health, ATK (default 1) increases the damage delt by ATTACKING. DEF (default 0) reduced the damage you receive, and MAG increases your max mana, mana regen, and the power of your spells
 
 ---------------2.3.1.2 list of enemies: 
+
+| Floor | Enemy name | HP | ATK | DEF |
+|---|---|---|---|---|
+|0|JIM|1|0|0|
+|1-14|Gremlin|5|1|0|
+|1-14|Worm|4|3|0|
+|1-14|Sludge|6|2|0|
+|15-29|Thief|20|14|0|
+|15-29|Large worm|16|16|0|
+|15-29|Large Sludge|24|10|0|
+|30-49|Desert horror|60|20|1|
+|30-49|Glob|41|54|0|
+|30-49,51-74|Vile Sludge|50|30|0|
+|50|Oops!|180|50|1|
+|50|Licky Louse|140|73|0|
+|50|Oops!|999|40|1|
+|51-74|Giant desert horror|200|30|3|
+|51-74|Patrol guard|100|65|1|
+|75-99|Sand stalker|100|60|0|
+|75-99|Patrol captain|120|65|2|
+|75-99|Shadow|1|150+?|0|
+|100|Gateway Sentinel|999|120|5|
+|101-149|City guard|100|65|1|
+|101-149|Guard captain|125|75|2|
+|101-149|City guard|100|65|1|
+|101-149|Shadow|1|150+?|0|
+|150|You|?|?|?|
+|151-199|Pirate|330|140|4|
+|151-199|Pirate captain|380|155|12|
+|151-199|Lake lurker|800|145|8|
+|200|Lophii|1555|185+?|12|
+
 
 ---------------2.3.1.3 rewards:
 
