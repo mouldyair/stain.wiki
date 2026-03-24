@@ -12,6 +12,8 @@ CHAPTERS:
 
 -1.4:XP and LEVELS
 
+-1.5:keybinds
+
 2: ascension
 
 -2.1:asc basics
@@ -49,6 +51,28 @@ each building costs 10 times more than the previous, however, it will produce sl
 -----1.4 XP and LEVELS:
 
 once you have purchased a building you will start gaining XP, every one stain produced by a building gives one XP, however clicking will decrease your XP. once you have enough XP and stains you can level up, leveling up will reset your XP but make your clicks more powerful. Note that XP loss by clicking increases with your level. the maximum level is 100.
+
+-----1.5 Keybinds:
+
+|Key(s)|Function|
+|---|---|
+|1|buy an autoclicker|
+|2|buy a stainshop|
+|3|buy propaganda|
+|4|buy chemical waste|
+|5|buy a mini goor|
+|6|buy a PLACEHOLDER|
+|7|buy a PLACEHOLDER|
+|8|buy a PLACEHOLDER|
+|Q,/|click|
+|A|ascend|
+|L|level up|
+|U|fight|
+|I|cast heal|
+|O|cast fire|
+|P|cast focus|
+
+
 
 ***
 
@@ -120,3 +144,15 @@ HEAL uses mana to regenerate your HP. FIRE uses mana to deal damage. FOCUS regen
 
 ---------------2.3.1.3 rewards:
 
+upon completing a floor you will be rewarded stains equal to ten times the floor number. in addition, every 50 floors will give you a key (see section 3.1) the rarity of the key depends on the floor:
+|Floor #|key rarity|
+|---|---|
+|50|bronze|
+|100|bronze|
+|150|bronze|
+|200|silver|
+|250|silver|
+|300|silver|
+|350|gold|
+|400|gold|
+|450|gold|
