@@ -124,7 +124,7 @@ HEAL uses mana to regenerate your HP. FIRE uses mana to deal damage. FOCUS regen
 |30-49,51-74|Vile Sludge|50|30|0|
 |50|Oops!|180|50|1|
 |50|Licky Louse|140|73|0|
-|50|Oops!|999|40|1|
+|50|rock|999|40|1|
 |51-74|Giant desert horror|200|30|3|
 |51-74|Patrol guard|100|65|1|
 |75-99|Sand stalker|100|60|0|
